@@ -46,8 +46,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Coordinators.Base" Version="11.0.1174" />
-        <PackageReference Include="Soenneker.Dtos.RequestDataOptions" Version="11.0.271" />
+        <PackageReference Include="Soenneker.Coordinators.Base" Version="11.0.1175" />
+        <PackageReference Include="Soenneker.Dtos.RequestDataOptions" Version="11.0.272" />
         <PackageReference Include="Soenneker.Dtos.Results.Paged" Version="11.0.80" />
     </ItemGroup>
 </Project>
